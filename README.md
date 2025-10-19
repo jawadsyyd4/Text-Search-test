@@ -1,0 +1,1 @@
+To start, simply run npm install to load all project dependencies . After the installation is complete,use the command npm run dev to launch the app in your browser.This is a modern react app built using Vite and styled with Tailwindcss.
